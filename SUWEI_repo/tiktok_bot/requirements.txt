@@ -1,0 +1,6 @@
+moviepy
+requests
+openai
+python-dotenv
+playwright
+pandas
